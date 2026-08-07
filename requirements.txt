@@ -1,0 +1,8 @@
+google-genai
+edge-tts
+ffmpeg-python
+pillow
+torch
+torchvision
+tqdm
+python-dotenv
